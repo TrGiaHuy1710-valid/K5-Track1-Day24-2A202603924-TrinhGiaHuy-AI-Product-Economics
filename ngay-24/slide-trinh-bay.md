@@ -4,7 +4,7 @@ Tự viết bằng lời của bạn, kể cả khi nhóm chiếu chung một b�
 
 ## Slide 1 · Kết luận
 
-<!-- Câu đầu tiên: quyết định + giá bán + 1 lý do bằng số. Ví dụ dạng câu: "Đề xuất [Làm / Thử nghiệm nhỏ … / Dừng], giá [số và cách tính tiền], vì [một con số chính]." Thử nghiệm nhỏ thì ghi quy mô và thời hạn. -->
+Đề xuất **Thử nghiệm nhỏ** ChấmNhanh với giá **3.900.000 đồng/tháng cho 600 bài + 5.500 đồng/bài vượt**, vì NPV cơ sở là **3,51 tỷ đồng** nhưng kịch bản xấu là **-3,23 tỷ đồng**. Thử 10 trung tâm trong 60 ngày.
 
 
 ## Slide 2 · Bằng chứng
@@ -13,19 +13,19 @@ Số của kịch bản cơ sở, trừ dòng ghi "xấu". Giữ nguyên chữ �
 
 | Con số | Giá trị | Ở đâu trong file |
 |---|---|---|
-| Chi phí mỗi việc | <!-- Điền --> | Sheet 1, B24 |
-| Biên lợi nhuận gộp | <!-- Điền --> | Sheet 4, C7 |
-| LTV ÷ CAC | <!-- Điền --> | Sheet 4, C11 |
-| LTV ÷ CAC, kịch bản xấu | <!-- Điền --> | Sheet 4, D11 |
-| Hoàn vốn CAC (tháng) | <!-- Điền --> | Sheet 4, C12 |
-| Hoàn vốn CAC (tháng), kịch bản xấu | <!-- Điền --> | Sheet 4, D12 |
-| NPV 24 tháng | <!-- Điền --> | Sheet 5, C44 |
-| NPV 24 tháng, kịch bản xấu | <!-- Điền --> | Sheet 5, D44 |
-| Tháng hết tiền, kịch bản xấu | <!-- Điền: số tháng, hoặc "không hết tiền" --> | Sheet 5, D47 |
+| Chi phí mỗi việc | **1.619 đồng** | Sheet 1, B24 |
+| Biên lợi nhuận gộp | **68,9%** | Sheet 4, C7 |
+| LTV ÷ CAC | **11,40 lần** | Sheet 4, C11 |
+| LTV ÷ CAC, kịch bản xấu | **2,94 lần** | Sheet 4, D11 |
+| Hoàn vốn CAC (tháng) | **1,95 tháng** | Sheet 4, C12 |
+| Hoàn vốn CAC (tháng), kịch bản xấu | **4,72 tháng** | Sheet 4, D12 |
+| NPV 24 tháng | **3.513.140.540 đồng** | Sheet 5, C44 |
+| NPV 24 tháng, kịch bản xấu | **-3.233.780.896 đồng** | Sheet 5, D44 |
+| Tháng hết tiền, kịch bản xấu | Không hết tiền trong 24 tháng | Sheet 5, D47 |
 
 ## Slide 3 · Rủi ro
 
-<!-- Biến nguy hiểm nhất (sheet 5, B66) và vì sao nó dễ thay đổi; luật xử lý NẾU – TRONG – THÌ – KHÔNG THÌ (sheet 7, câu 4); mức cảnh báo bạn sẽ theo dõi. -->
+Biến nguy hiểm nhất là **doanh thu bình quân giảm 20%**, làm NPV giảm khoảng **2,91 tỷ đồng** so với cơ sở. Theo dõi doanh thu/khách, churn và CAC mỗi tuần. NẾU NPV cơ sở hoặc xấu dưới 0 trong 2 tháng trên 10 trung tâm, THÌ dừng mở rộng và thiết kế lại gói. KHÔNG THÌ không hạ phí vượt dưới giá sàn và không bỏ giáo viên kiểm tra.
 
 
 ## Link slide của nhóm (nếu có)
